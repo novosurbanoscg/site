@@ -4,15 +4,7 @@
 		"url": "/"
 	},
 	{
-		"name": "Blog",
-		"url": "/blog"
-	},
-	{
-		"name": "Design",
-		"url": "/design"
-	},
-	{
-		"name": "Elements",
-		"url": "/elements"
+		"name": "Manifesto",
+		"url": "/manifesto"
 	}
 ]

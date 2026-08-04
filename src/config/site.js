@@ -1,8 +1,8 @@
-const SITE_URL = import.meta.env.PUBLIC_SITE_URL || "https://ricoui-astro-starter.vercel.app";
+const SITE_URL = import.meta.env.PUBLIC_SITE_URL || "https://novosurbanoscg.github.io/site/";
 
 export const siteConfig = {
-	title: "Design-led Astro Starter",
-	author: "",
+	title: "Novos Urbanos",
+	author: "Jefferson Neves",
 	url: SITE_URL,
 	utm: {
 		source: SITE_URL,
@@ -10,15 +10,14 @@ export const siteConfig = {
 		campaign: "navigation",
 	},
 	meta: {
-		title: "Design-led Astro Starter - Astro 7 template",
+		title: "Coletivo Cultural de de Cicloativistas Novos Urbanos",
 		description:
-			"A generic Astro 7 starter for design-driven sites, with Blog, DESIGN.md, Elements, Tailwind CSS v4, MDX, and a reusable theme system.",
+			"Site do Coletivo Cultural de de Cicloativistas Novos Urbanos, um grupo de cicloativistas que promove a cultura da bicicleta e a mobilidade urbana sustentável.",
 		keywords:
-			"astro starter, astro 7 template, design system, tailwind css, mdx blog, website theme",
-		image: `${SITE_URL}/assets/preview.jpg`,
+			"novos urbanos, campina grande, cicloativismo, mobilidade urbana, cultura da bicicleta, coletivo cultural, eventos de ciclismo, sustentabilidade urbana, transporte ativo, comunidade de ciclistas",
 		twitterHandle: "",
 	},
 	social: {
-		github: "https://github.com/ricocc/ricoui-astro-starter",
+		github: "https://github.com/novosurbanoscg/",
 	},
 };
